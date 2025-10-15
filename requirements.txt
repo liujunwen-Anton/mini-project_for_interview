@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+geopandas
+pyproj
+shapely
+rtree
+pyogrio
+fiona
+pyarrow
